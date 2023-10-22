@@ -29,4 +29,4 @@ implementation 'io.github.semperetante:tinkoffsdk:1.0'
 
 ## Использование
 
-В SDK реализованы методы для работы с [API терминалов](wiki/Terminal.md) и методы для работы с [API для бизнеса](wiki/Business.md)
+В SDK реализованы методы для работы с [API терминалов](Работа-с-API-для-бизнеса) и методы для работы с [API для бизнеса](wiki/Business.md)
