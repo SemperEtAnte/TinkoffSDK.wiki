@@ -1,5 +1,3 @@
-# API Tinkoff для бизнеса (выставления счетов)
-
 Для работы с API используется класс `TinkoffBusinessApi`. 
 В качестве параметра конструктора передается токен организации. 
 О том как его получить читайте в [официальной документации](https://developer.tinkoff.ru/docs/intro/manuals/self-service-auth)
